@@ -7,8 +7,10 @@ The programming language, game engine, or framework may change, but the underlyi
 ## Completed
 
 ### Flood Fill (BFS)
+### A* Search 
 
 A visualization of the Flood Fill algorithm using **Breadth-First Search (BFS)**.
+A visualization of the A* Algorithm Over An Isometric tileset, Click the tile you want the tile to be , and the rectangle(player) moves to that tile, the path it chooses and destination is seen with other colour tiles. 
 
 #### Features
 - Reads a grid from a `.txt` map file.
