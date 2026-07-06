@@ -162,7 +162,6 @@ while running:
                 img = grass1
             display.blit(img, (sx, sy))
 
-    # Draw the player as a simple rect sitting on its current tile
     px, py = grid_to_screen(*player_pos)
     player_rect = pygame.Rect(0, 0, TILE_W, TILE_W)
     player_rect.center = (px + TILE_W, py + TILE_H)
@@ -171,7 +170,7 @@ while running:
 
     screen.blit(pygame.transform.scale(display, screen.get_size()), (0, 0))
     pygame.display.flip()
-    clock.tick(60)
+    clock.tick(30)
 
 pygame.quit()
 quit()
